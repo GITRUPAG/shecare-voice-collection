@@ -1,0 +1,308 @@
+
+.mission {
+  margin-top: 24px;
+}
+
+.sos-mission {
+  background: #fff0f4;
+  border-radius: 16px;
+  padding: 22px;
+  margin: 22px 0;
+  border: 1px solid #f5d4df;
+}
+
+.sos-icon {
+  font-size: 36px;
+}
+
+.sos-mission h3,
+.mission h2,
+.mission-thanks {
+  color: #a84365;
+}
+
+.mission-thanks {
+  font-weight: 600;
+}
+
+.ambassador-benefit {
+  background: #fff0f5;
+  border: 1px solid #f5d4df;
+  border-radius: 16px;
+  padding: 22px;
+  margin: 20px 0;
+  color: #91435f;
+}
+
+.ambassador-benefit h2 {
+  color: #a84365;
+}
+
+.support-section {
+  background: #fff8fb;
+  border: 1px solid #f1ccda;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.support-section h3 {
+  color: #a84365;
+}
+
+.support-section a,
+.support-text a,
+footer a {
+  color: #b34f75;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.support-section a:hover,
+.support-text a:hover,
+footer a:hover {
+  text-decoration: underline;
+}
+
+.privacy-note {
+  color: #80576a;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.success-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(39, 18, 30, 0.72);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  overflow-y: auto;
+  animation: fadeIn 0.5s ease;
+}
+
+.success-card {
+  position: relative;
+  width: min(100%, 480px);
+  max-height: 95vh;
+  overflow-y: auto;
+  background: linear-gradient(145deg, #fff8fb, #ffe5ed);
+  border-radius: 26px;
+  padding: 28px 22px;
+  text-align: center;
+  box-shadow: 0 20px 70px rgba(0,0,0,.2);
+}
+
+.celebration {
+  font-size: 28px;
+  animation: sparkle 2s infinite;
+}
+
+.woman-animation {
+  position: relative;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px auto;
+}
+
+.woman-face {
+  font-size: 75px;
+  animation: gentleFloat 2s ease-in-out infinite;
+}
+
+.floating-heart {
+  position: absolute;
+  font-size: 25px;
+  animation: heartFloat 2.5s ease-in-out infinite;
+}
+
+.heart-one {
+  left: 15%;
+  top: 45%;
+}
+
+.heart-two {
+  right: 15%;
+  top: 20%;
+  animation-delay: .6s;
+}
+
+.heart-three {
+  right: 23%;
+  bottom: 0;
+  animation-delay: 1s;
+}
+
+.success-card > h2 {
+  color: #a84365;
+  font-size: 26px;
+  margin: 12px 0;
+}
+
+.success-card > p {
+  color: #725b66;
+  line-height: 1.7;
+}
+
+.thank-you {
+  color: #a84365;
+  font-weight: 700;
+  margin: 20px 0;
+}
+
+.contributor-badge {
+  width: 100%;
+  max-width: 340px;
+  margin: 25px auto;
+  padding: 25px 15px;
+  text-align: center;
+  border: 3px solid #d99ab2;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #fff8fb, #ffe1eb);
+  color: #a84365;
+  box-shadow: 0 8px 25px rgba(168, 67, 101, .12);
+  animation: badgeReveal 1s ease both;
+}
+
+.contributor-badge .badge-icon {
+  font-size: 45px;
+}
+
+.contributor-badge .badge-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.contributor-badge h2 {
+  color: #a84365;
+  margin: 8px 0;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.contributor-badge .badge-divider {
+  margin: 15px;
+  font-size: 22px;
+}
+
+.contributor-badge strong {
+  font-size: 19px;
+}
+
+.contributor-badge p {
+  font-weight: 700;
+}
+
+.contributor-badge small {
+  color: #80576a;
+}
+
+.contributor-badge .badge-heart {
+  margin-top: 20px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.badge-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.badge-actions button,
+.continue-button {
+  background: #b65c7b;
+  color: white;
+  border: none;
+  padding: 13px 18px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.badge-actions button:hover,
+.continue-button:hover {
+  background: #963e60;
+}
+
+.support-text {
+  font-size: 13px;
+  color: #725b66;
+  line-height: 1.6;
+}
+
+.continue-button {
+  margin-top: 15px;
+  min-width: 140px;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes heartFloat {
+  0%, 100% {
+    transform: translateY(8px) scale(.9);
+    opacity: .5;
+  }
+  50% {
+    transform: translateY(-18px) scale(1.2);
+    opacity: 1;
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes badgeReveal {
+  from {
+    opacity: 0;
+    transform: scale(.7) rotate(-8deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .success-card {
+    padding: 22px 15px;
+  }
+
+  .badge-actions {
+    flex-direction: column;
+  }
+
+  .badge-actions button {
+    width: 100%;
+  }
+}
